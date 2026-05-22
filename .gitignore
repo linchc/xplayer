@@ -1,0 +1,11 @@
+node_modules/
+build/
+.dart_tool/
+.env
+*.db
+*.apk
+*.so
+*.aar
+ios/Pods/
+ios/.symlinks/
+android/.gradle/
